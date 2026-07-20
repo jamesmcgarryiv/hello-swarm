@@ -10,7 +10,9 @@ on:
 
 jobs:
   run:
-    runs-on: ubuntu-latest
+    # 22.04: the newest runner image that still carries Python 3.8, the oldest
+    # version the script claims. 3.12 covers current.
+    runs-on: ubuntu-22.04
     strategy:
       matrix:
         python-version: ["3.8", "3.12"]

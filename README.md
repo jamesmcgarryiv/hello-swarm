@@ -13,8 +13,8 @@ One Python file, zero dependencies, Python 3.8+. It runs in two halves:
    including the part where flipping a single bit makes verification fail.
 
 ```
-curl -O https://cascadedynamics.ai/hello_swarm.py
-python3 hello_swarm.py
+git clone https://github.com/Cascade-Dynamics-AI/hello-swarm
+python3 hello-swarm/hello_swarm.py
 ```
 
 ## What the local half shows
